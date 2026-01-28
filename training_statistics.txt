@@ -1,0 +1,8 @@
+CartPole DQN Training Statistics
+============================================================
+
+Total Episodes: 500
+Average Reward: 331.4106961393945
+Final 100 Episodes Avg: 482.59116748394285
+Max Reward: 500.0
+Min Reward: 10.0
